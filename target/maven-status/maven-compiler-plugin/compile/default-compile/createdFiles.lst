@@ -1,0 +1,7 @@
+com\Test\Oneth\CrudOperations\Repository\StudentRepository.class
+com\Test\Oneth\CrudOperations\src\StudentRequest.class
+com\Test\Oneth\CrudOperations\src\StudentResponse.class
+com\Test\Oneth\CrudOperations\Controller\StudentController.class
+com\Test\Oneth\CrudOperations\Service\StudentService.class
+com\Test\Oneth\CrudOperations\Repository\StudentList.class
+com\Test\Oneth\CrudOperations\CrudOperationsApplication.class
